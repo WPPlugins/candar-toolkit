@@ -1,0 +1,16 @@
+/* Candar Toolkit: fallback cookie banner (only when the theme has no candar/templates/cookie-banner.php). */
+.ctk-cookie{position:fixed;z-index:99990;left:16px;right:16px;bottom:16px;max-width:720px;margin:0 auto;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;padding:16px 20px;background:#fff;color:#1d2327;border:1px solid #dcdcde;border-radius:8px;box-shadow:0 8px 30px rgba(0,0,0,.18);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;box-sizing:border-box}
+.ctk-cookie[hidden]{display:none}
+.ctk-cookie__body{flex:1 1 320px;min-width:0}
+.ctk-cookie__title{margin:0 0 4px;font-weight:700}
+.ctk-cookie__text{margin:0}
+.ctk-cookie__text a{color:inherit}
+.ctk-cookie__actions{display:flex;flex-wrap:wrap;gap:8px}
+.ctk-cookie__btn{cursor:pointer;padding:8px 16px;border:1px solid #8c8f94;border-radius:6px;background:#fff;color:#1d2327;font:inherit}
+.ctk-cookie__btn--primary{background:#1d2327;border-color:#1d2327;color:#fff}
+.ctk-cookie-dialog{max-width:min(520px,calc(100vw - 32px));padding:20px;border:1px solid #dcdcde;border-radius:8px;color:#1d2327;font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.ctk-cookie-dialog::backdrop{background:rgba(0,0,0,.4)}
+.ctk-cookie-dialog__row{display:flex;gap:10px;align-items:flex-start;margin:12px 0}
+.ctk-cookie-dialog__row input{margin-top:5px}
+.ctk-cookie-dialog .ctk-cookie__actions{justify-content:flex-end;margin-top:16px}
+@media (max-width:480px){.ctk-cookie{left:8px;right:8px;bottom:8px}.ctk-cookie__actions{width:100%}.ctk-cookie__btn{flex:1}}

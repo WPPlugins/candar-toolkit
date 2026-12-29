@@ -1,0 +1,3301 @@
+# Copyright (C) 2026 Candar Teknoloji
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-26T23:50:55+00:00\n"
+"Project-Id-Version: Candar Toolkit 1.0.9\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/candar-toolkit\n"
+"X-Domain: candar-toolkit\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: candar-toolkit.php:3
+msgid "Candar Toolkit"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: candar-toolkit.php:4
+msgid "https://candarteknoloji.com/plugins/candar-toolkit/"
+msgstr ""
+
+#. Description of the plugin
+#: candar-toolkit.php:5
+msgid "Companion plugin for Candar themes: settings screens, blocks, page sections, catalog tools, security, legal pages and demo content. Free, no ads, no upsells."
+msgstr ""
+
+#. Author of the plugin
+#: candar-toolkit.php:9
+msgid "Candar Teknoloji"
+msgstr ""
+
+#. Author URI of the plugin
+#: candar-toolkit.php:10
+msgid "https://candarteknoloji.com/"
+msgstr ""
+
+#: data/icons-common.php:12
+msgid "Microchip"
+msgstr ""
+
+#: data/icons-common.php:13
+msgid "Memory"
+msgstr ""
+
+#: data/icons-common.php:14
+msgid "Hard Drive"
+msgstr ""
+
+#: data/icons-common.php:15
+msgid "Network Wired"
+msgstr ""
+
+#: data/icons-common.php:16
+msgid "Plug"
+msgstr ""
+
+#: data/icons-common.php:17
+msgid "Layer Group"
+msgstr ""
+
+#: data/icons-common.php:18
+msgid "Display"
+msgstr ""
+
+#: data/icons-common.php:19
+msgid "Server"
+msgstr ""
+
+#: data/icons-common.php:20
+msgid "Database"
+msgstr ""
+
+#: data/icons-common.php:21
+msgid "Cubes"
+msgstr ""
+
+#: data/icons-common.php:22
+msgid "Table Cells"
+msgstr ""
+
+#: data/icons-common.php:23
+msgid "Ruler Vertical"
+msgstr ""
+
+#: data/icons-common.php:24
+msgid "Ruler Horizontal"
+msgstr ""
+
+#: data/icons-common.php:25
+msgid "Arrows Left Right"
+msgstr ""
+
+#: data/icons-common.php:26
+msgid "Diagram Project"
+msgstr ""
+
+#: data/icons-common.php:27
+msgid "Bolt"
+msgstr ""
+
+#: data/icons-common.php:28
+msgid "Fan"
+msgstr ""
+
+#: data/icons-common.php:29
+msgid "Temperature Half"
+msgstr ""
+
+#: data/icons-common.php:30
+msgid "Gauge High"
+msgstr ""
+
+#: data/icons-common.php:31
+msgid "Shield Halved"
+msgstr ""
+
+#: data/icons-common.php:32
+msgid "Award"
+msgstr ""
+
+#: data/icons-common.php:33
+msgid "Handshake"
+msgstr ""
+
+#: data/icons-common.php:34
+msgid "Headset"
+msgstr ""
+
+#: data/icons-common.php:35
+msgid "Sliders"
+msgstr ""
+
+#: data/icons-common.php:36
+msgid "Truck Fast"
+msgstr ""
+
+#: data/icons-common.php:37
+msgid "Screwdriver Wrench"
+msgstr ""
+
+#: data/icons-common.php:38
+msgid "Check"
+msgstr ""
+
+#: data/icons-common.php:39
+msgid "Circle Check"
+msgstr ""
+
+#: data/icons-common.php:40
+msgid "Circle Info"
+msgstr ""
+
+#: data/icons-common.php:41
+msgid "Lightbulb"
+msgstr ""
+
+#: data/icons-common.php:42
+msgid "Cloud"
+msgstr ""
+
+#: data/icons-common.php:43
+msgid "Lock"
+msgstr ""
+
+#: data/icons-common.php:44
+msgid "Users"
+msgstr ""
+
+#: data/icons-common.php:45
+msgid "Building"
+msgstr ""
+
+#: data/icons-common.php:46
+#: src/Legal/Company.php:125
+#: src/Legal/Cookie.php:196
+msgid "Phone"
+msgstr ""
+
+#: data/icons-common.php:47
+msgid "Envelope"
+msgstr ""
+
+#: data/icons-common.php:48
+msgid "Clock"
+msgstr ""
+
+#: data/icons-common.php:49
+msgid "Location Dot"
+msgstr ""
+
+#: data/icons-common.php:50
+msgid "Location Arrow"
+msgstr ""
+
+#: data/icons-common.php:51
+msgid "Paper Plane"
+msgstr ""
+
+#: data/icons-common.php:52
+msgid "Magnifying Glass"
+msgstr ""
+
+#: data/icons-common.php:53
+msgid "Arrow Right"
+msgstr ""
+
+#: data/icons-common.php:54
+msgid "File Lines"
+msgstr ""
+
+#: data/icons-common.php:55
+msgid "Tag"
+msgstr ""
+
+#: data/icons-common.php:56
+msgid "Bullseye"
+msgstr ""
+
+#: data/icons-common.php:57
+msgid "Eye"
+msgstr ""
+
+#: data/icons-common.php:58
+msgid "Circle Question"
+msgstr ""
+
+#: data/icons-common.php:59
+msgid "Chart Line"
+msgstr ""
+
+#: data/icons-common.php:60
+msgid "Globe"
+msgstr ""
+
+#: data/icons-common.php:61
+msgid "Star"
+msgstr ""
+
+#: data/icons-common.php:62
+msgid "Gears"
+msgstr ""
+
+#: data/icons-common.php:63
+msgid "Rocket"
+msgstr ""
+
+#: data/icons-common.php:64
+msgid "Leaf"
+msgstr ""
+
+#: data/icons-common.php:65
+msgid "User Tie"
+msgstr ""
+
+#: data/icons-common.php:66
+msgid "Briefcase"
+msgstr ""
+
+#: data/icons-common.php:67
+msgid "Calendar Check"
+msgstr ""
+
+#: data/icons-common.php:68
+msgid "Box"
+msgstr ""
+
+#: data/icons-common.php:69
+msgid "Wrench"
+msgstr ""
+
+#: data/icons-common.php:70
+msgid "List Check"
+msgstr ""
+
+#: data/icons-common.php:71
+msgid "Industry"
+msgstr ""
+
+#: data/icons-common.php:72
+msgid "Thumbs Up"
+msgstr ""
+
+#: data/icons-common.php:73
+msgid "Graduation Cap"
+msgstr ""
+
+#: data/icons-common.php:74
+msgid "Percent"
+msgstr ""
+
+#: data/icons-common.php:75
+msgid "People Group"
+msgstr ""
+
+#: data/icons-common.php:76
+msgid "Circle Play"
+msgstr ""
+
+#: data/icons-common.php:77
+msgid "Image"
+msgstr ""
+
+#: data/icons-common.php:78
+msgid "Quote Left"
+msgstr ""
+
+#: data/icons-common.php:79
+msgid "Ethernet"
+msgstr ""
+
+#: data/icons-common.php:80
+msgid "Sitemap"
+msgstr ""
+
+#: data/icons-common.php:81
+msgid "Circle Nodes"
+msgstr ""
+
+#: data/icons-common.php:82
+msgid "Link"
+msgstr ""
+
+#: data/icons-common.php:83
+msgid "Tower Broadcast"
+msgstr ""
+
+#: data/icons-common.php:84
+msgid "Sd Card"
+msgstr ""
+
+#: data/icons-common.php:85
+msgid "Box Archive"
+msgstr ""
+
+#: data/icons-common.php:86
+msgid "Usb"
+msgstr ""
+
+#: data/icons-common.php:87
+msgid "Cube"
+msgstr ""
+
+#: data/icons-common.php:88
+msgid "Computer"
+msgstr ""
+
+#: data/icons-common.php:89
+msgid "Laptop"
+msgstr ""
+
+#: data/icons-common.php:90
+msgid "Power Off"
+msgstr ""
+
+#: data/icons-common.php:91
+msgid "Snowflake"
+msgstr ""
+
+#: data/icons-common.php:92
+msgid "Ruler Combined"
+msgstr ""
+
+#: data/icons-common.php:93
+msgid "Weight Hanging"
+msgstr ""
+
+#: src/Admin/Ajax.php:45
+#: src/Core/Request.php:221
+#: src/Core/Request.php:233
+#: src/Core/Request.php:245
+#: src/Core/Request.php:248
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: src/Admin/Ajax.php:87
+#: src/Admin/Assets.php:72
+msgid "Could not be added."
+msgstr ""
+
+#: src/Admin/Assets.php:54
+#: src/Admin/FieldRenderer.php:223
+#: assets/editor/editor.js:123
+msgid "Select image"
+msgstr ""
+
+#: src/Admin/Assets.php:55
+#: src/Admin/FieldRenderer.php:223
+#: assets/editor/editor.js:123
+msgid "Select file"
+msgstr ""
+
+#: src/Admin/Assets.php:56
+msgid "Use"
+msgstr ""
+
+#: src/Admin/Assets.php:57
+msgid "Choose icon"
+msgstr ""
+
+#: src/Admin/Assets.php:58
+#: assets/editor/editor.js:68
+#: assets/editor/editor.js:102
+msgid "No icon"
+msgstr ""
+
+#: src/Admin/Assets.php:59
+#: assets/editor/editor.js:100
+msgid "Search icons: server, disk, network..."
+msgstr ""
+
+#: src/Admin/Assets.php:60
+#: src/Core/IconsScreen.php:92
+#: src/Core/IconsScreen.php:96
+msgid "My icons"
+msgstr ""
+
+#: src/Admin/Assets.php:61
+msgid "Theme icons"
+msgstr ""
+
+#: src/Admin/Assets.php:62
+msgid "Common icons"
+msgstr ""
+
+#: src/Admin/Assets.php:63
+msgid "All Font Awesome icons"
+msgstr ""
+
+#: src/Admin/Assets.php:64
+#: src/Admin/FieldRenderer.php:131
+#: assets/editor/editor.js:134
+msgid "Choose color"
+msgstr ""
+
+#: src/Admin/Assets.php:65
+#: src/Catalog/Settings.php:347
+#: assets/editor/editor.js:141
+msgid "Default"
+msgstr ""
+
+#: src/Admin/Assets.php:66
+#: assets/editor/editor.js:142
+#: assets/editor/editor.js:343
+#: assets/editor/editor.js:348
+msgid "Done"
+msgstr ""
+
+#: src/Admin/Assets.php:67
+#: assets/editor/editor.js:176
+msgid "Search..."
+msgstr ""
+
+#: src/Admin/Assets.php:68
+msgid "Nothing found."
+msgstr ""
+
+#: src/Admin/Assets.php:69
+msgid "Add to list"
+msgstr ""
+
+#: src/Admin/Assets.php:70
+msgid "New name"
+msgstr ""
+
+#: src/Admin/Assets.php:71
+msgid "Added to the list."
+msgstr ""
+
+#. translators: %d: number of rows.
+#: src/Admin/Assets.php:74
+#, php-format
+msgid "%d rows added."
+msgstr ""
+
+#: src/Admin/Assets.php:75
+msgid "The list is full."
+msgstr ""
+
+#: src/Admin/Assets.php:76
+msgid "You have unsaved changes."
+msgstr ""
+
+#: src/Admin/Assets.php:77
+msgid "Reset the chosen screens to the theme defaults? You can undo this once."
+msgstr ""
+
+#: src/Admin/CustomizeLinks.php:34
+#: src/Admin/Guide.php:92
+#: views/admin/customize.php:15
+msgid "Customize"
+msgstr ""
+
+#: src/Admin/CustomizeLinks.php:84
+#: views/admin/demo.php:29
+msgid "Menus"
+msgstr ""
+
+#: src/Admin/CustomizeLinks.php:87
+msgid "Widgets"
+msgstr ""
+
+#: src/Admin/CustomizeLinks.php:129
+#: src/Admin/Guide.php:242
+#: src/Admin/ScreenPage.php:30
+msgid "You are not allowed to see this page."
+msgstr ""
+
+#: src/Admin/FieldRenderer.php:107
+#: src/Security/Security.php:141
+msgid "On"
+msgstr ""
+
+#: src/Admin/FieldRenderer.php:177
+#: views/admin/page-sections.php:86
+#: assets/editor/editor.js:238
+msgid "- Select -"
+msgstr ""
+
+#. translators: %s: saved value.
+#: src/Admin/FieldRenderer.php:191
+#: assets/editor/editor.js:240
+#, js-format,php-format
+msgid "%s (not in list)"
+msgstr ""
+
+#: src/Admin/FieldRenderer.php:224
+#: assets/editor/editor.js:125
+#: assets/editor/editor.js:174
+msgid "Remove"
+msgstr ""
+
+#: src/Admin/FieldRenderer.php:225
+msgid "Choosing a file needs JavaScript."
+msgstr ""
+
+#: src/Admin/FieldRenderer.php:246
+#: assets/editor/editor.js:202
+#: assets/editor/editor.js:341
+msgid "Duplicate"
+msgstr ""
+
+#: src/Admin/FieldRenderer.php:248
+#: assets/editor/editor.js:200
+msgid "Move up"
+msgstr ""
+
+#: src/Admin/FieldRenderer.php:249
+#: assets/editor/editor.js:201
+msgid "Move down"
+msgstr ""
+
+#: src/Admin/FieldRenderer.php:250
+#: assets/editor/editor.js:203
+#: assets/editor/editor.js:342
+msgid "Delete"
+msgstr ""
+
+#: src/Admin/FieldRenderer.php:258
+#: assets/editor/editor.js:198
+msgid "Drag to move"
+msgstr ""
+
+#: src/Admin/FieldRenderer.php:258
+msgid "Move: drag, or use the up and down arrow keys"
+msgstr ""
+
+#: src/Admin/FieldRenderer.php:328
+msgid "Open all"
+msgstr ""
+
+#: src/Admin/FieldRenderer.php:328
+msgid "Close all"
+msgstr ""
+
+#: src/Admin/FieldRenderer.php:342
+#: assets/editor/editor.js:209
+msgid "Add"
+msgstr ""
+
+#: src/Admin/FieldRenderer.php:344
+msgid "Bulk paste"
+msgstr ""
+
+#: src/Admin/FieldRenderer.php:348
+msgid "Paste rows from a spreadsheet or a web page. Supported: tab separated columns, \"Name: Value\", \"Name | Value\". A line starting with # starts a group."
+msgstr ""
+
+#: src/Admin/FieldRenderer.php:348
+msgid "Add rows"
+msgstr ""
+
+#: src/Admin/FieldRenderer.php:348
+msgid "Replace existing rows"
+msgstr ""
+
+#: src/Admin/FieldRenderer.php:395
+#: src/Admin/FieldRenderer.php:432
+#: src/Admin/FieldRenderer.php:436
+#: src/Admin/PageSections.php:155
+#: views/admin/shared.php:19
+msgid "Shared section"
+msgstr ""
+
+#: src/Admin/FieldRenderer.php:413
+#: views/admin/page-sections.php:136
+msgid "Section type"
+msgstr ""
+
+#: src/Admin/FieldRenderer.php:417
+#: views/admin/page-sections.php:142
+msgid "Add section"
+msgstr ""
+
+#: src/Admin/FieldRenderer.php:418
+msgid "Adding sections needs JavaScript. You can still change, hide and save the sections above."
+msgstr ""
+
+#: src/Admin/FieldRenderer.php:465
+#: views/admin/page-sections.php:44
+msgid "Show"
+msgstr ""
+
+#: src/Admin/FieldRenderer.php:485
+#: src/Catalog/Settings.php:391
+#: src/Core/IconsScreen.php:103
+msgid "Name"
+msgstr ""
+
+#: src/Admin/FieldRenderer.php:494
+#: src/Catalog/ProductFields.php:83
+msgid "Icon"
+msgstr ""
+
+#: src/Admin/FieldRenderer.php:508
+msgid "Add name"
+msgstr ""
+
+#: src/Admin/FieldRenderer.php:509
+msgid "Renaming an entry also renames it everywhere it is used. A deleted name stays on the items that use it, marked \"not in list\"."
+msgstr ""
+
+#: src/Admin/Guide.php:37
+#: views/admin/guide.php:15
+#: views/admin/page-sections.php:68
+#: views/admin/screen.php:22
+msgid "Guide"
+msgstr ""
+
+#: src/Admin/Guide.php:45
+msgid "Getting started"
+msgstr ""
+
+#: src/Admin/Guide.php:46
+msgid "Site"
+msgstr ""
+
+#: src/Admin/Guide.php:47
+#: src/Legal/Legal.php:163
+#: src/Legal/Legal.php:164
+#: views/admin/demo.php:23
+msgid "Pages"
+msgstr ""
+
+#: src/Admin/Guide.php:48
+msgid "Store"
+msgstr ""
+
+#: src/Admin/Guide.php:49
+msgid "Content and legal pages"
+msgstr ""
+
+#: src/Admin/Guide.php:50
+msgid "Maintenance"
+msgstr ""
+
+#: src/Admin/Guide.php:78
+#: views/admin/demo.php:43
+msgid "Demo content"
+msgstr ""
+
+#: src/Admin/Guide.php:79
+msgid "Appearance > Candar Demo Import sets up the theme's sample site in one step: pages, products, menus, settings, logo, fonts, contact form and legal pages."
+msgstr ""
+
+#: src/Admin/Guide.php:82
+msgid "Install the recommended plugins first (WooCommerce; Fluent Forms or WPForms for the contact form)."
+msgstr ""
+
+#: src/Admin/Guide.php:83
+msgid "Press \"Import demo content\". The images are downloaded from the theme author's site; nothing else is sent anywhere."
+msgstr ""
+
+#: src/Admin/Guide.php:84
+msgid "\"Remove\" deletes only what the demo added and puts back the settings it changed. Pages you created or edited yourself stay; legal pages that already existed are not touched."
+msgstr ""
+
+#: src/Admin/Guide.php:93
+msgid "Logo, colors, fonts and layout stay in Appearance > Customize, with its live preview. Candar > Customize lists the theme's sections and opens each one there."
+msgstr ""
+
+#: src/Admin/Guide.php:100
+#: src/Legal/Company.php:101
+#: src/Legal/Company.php:102
+#: src/Legal/Legal.php:274
+msgid "Company details"
+msgstr ""
+
+#: src/Admin/Guide.php:101
+msgid "Legal name, address, registry and tax numbers, phone and email. The legal pages, the imprint and the theme's contact fields use them."
+msgstr ""
+
+#: src/Admin/Guide.php:108
+#: src/Security/Security.php:106
+msgid "Security"
+msgstr ""
+
+#: src/Admin/Guide.php:109
+msgid "Login protection, hiding user names, XML-RPC, security headers and server rules. The Status tab checks the site and fixes what it can."
+msgstr ""
+
+#: src/Admin/Guide.php:112
+msgid "Login with email address only is off by default; turn it on here if you want it."
+msgstr ""
+
+#: src/Admin/Guide.php:113
+msgid "After a server or plugin change, open Status and press \"Check now\"."
+msgstr ""
+
+#: src/Admin/Guide.php:121
+msgid "Fonts and icons"
+msgstr ""
+
+#: src/Admin/Guide.php:122
+msgid "The theme's own fonts are chosen in Appearance > Customize > Fonts. Upload a font the theme does not have in Candar > Fonts (WOFF2); icons are chosen from the icon list."
+msgstr ""
+
+#: src/Admin/Guide.php:129
+msgid "Page contents and shared sections"
+msgstr ""
+
+#: src/Admin/Guide.php:130
+msgid "Every page is made of the theme's blocks. Edit them in the page editor or in Candar > Page contents; both change the same blocks."
+msgstr ""
+
+#: src/Admin/Guide.php:133
+msgid "A block can be hidden without deleting it, moved, or copied to another page."
+msgstr ""
+
+#: src/Admin/Guide.php:134
+msgid "A shared section (for example a campaign band) is edited once in Candar > Shared sections and shown on every page that uses it."
+msgstr ""
+
+#: src/Admin/Guide.php:135
+msgid "Candar > Layouts and defaults holds the ready page layouts and the default contents of new pages."
+msgstr ""
+
+#: src/Admin/Guide.php:143
+msgid "Catalog: prices, stock, badges, filters and compare"
+msgstr ""
+
+#: src/Admin/Guide.php:144
+msgid "Candar > Catalog sets how products are shown: prices on or off, stock labels, badges, filters, compare and short category addresses."
+msgstr ""
+
+#: src/Admin/Guide.php:147
+msgid "Badges come from product tags: add a tag to the badge list, choose its color and shape. Cards show at most the number set there."
+msgstr ""
+
+#: src/Admin/Guide.php:148
+msgid "Filters use the product attributes; the filter index updates itself when a product is saved."
+msgstr ""
+
+#: src/Admin/Guide.php:149
+msgid "Short category addresses (example.com/switches/) redirect the old long addresses."
+msgstr ""
+
+#: src/Admin/Guide.php:157
+msgid "Legal pages and cookie notice"
+msgstr ""
+
+#: src/Admin/Guide.php:158
+msgid "Candar > Legal pages writes the personal data notice, cookie policy, privacy notice, imprint and disclaimer from the company details, and shows the cookie notice when it is needed."
+msgstr ""
+
+#: src/Admin/Guide.php:159
+msgid "The texts are a starting point, not legal advice: have them checked for your business."
+msgstr ""
+
+#: src/Admin/Guide.php:165
+msgid "Sitemap and SEO plugins"
+msgstr ""
+
+#: src/Admin/Guide.php:166
+msgid "Without an SEO plugin, WordPress's own sitemap (/wp-sitemap.xml) lists pages, posts, products and product categories."
+msgstr ""
+
+#: src/Admin/Guide.php:169
+msgid "An SEO plugin (Rank Math, Yoast SEO, SEOPress, All in One SEO...) replaces it with its own sitemap. In its sitemap settings, check that Products and Product categories are included; some plugins leave product categories out by default."
+msgstr ""
+
+#: src/Admin/Guide.php:170
+msgid "Send the sitemap address to Google Search Console after the site goes live."
+msgstr ""
+
+#: src/Admin/Guide.php:177
+msgid "Cache"
+msgstr ""
+
+#: src/Admin/Guide.php:178
+msgid "Candar settings clear LiteSpeed Cache when they are saved. With another cache plugin, clear its cache if a change does not show on the site."
+msgstr ""
+
+#: src/Admin/LayoutsPage.php:43
+#: views/admin/demo.php:28
+#: views/admin/shared.php:13
+msgid "Shared sections"
+msgstr ""
+
+#: src/Admin/LayoutsPage.php:45
+#: views/admin/layouts.php:25
+msgid "Layouts and defaults"
+msgstr ""
+
+#. translators: %s: page title.
+#: src/Admin/LayoutsPage.php:138
+#, php-format
+msgid "\"%s\" now follows its layout. The previous version is in the page revisions."
+msgstr ""
+
+#: src/Admin/LayoutsPage.php:141
+#: src/Admin/ScreenPage.php:88
+msgid "Settings saved."
+msgstr ""
+
+#. translators: %d: number of screens.
+#: src/Admin/LayoutsPage.php:177
+#, php-format
+msgid "%d screen was reset to the theme defaults."
+msgid_plural "%d screens were reset to the theme defaults."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/LayoutsPage.php:201
+msgid "The last reset was undone."
+msgstr ""
+
+#: src/Admin/PageSections.php:42
+#: src/Admin/PageSections.php:73
+msgid "Page contents"
+msgstr ""
+
+#. translators: %d: number of items in the section (slides, cards...).
+#: src/Admin/PageSections.php:143
+#, php-format
+msgid "%d item"
+msgid_plural "%d items"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/PageSections.php:158
+msgid "Classic content"
+msgstr ""
+
+#: src/Admin/PageSections.php:250
+#: src/Admin/ScreenPage.php:70
+#: src/Catalog/Settings.php:631
+#: src/Core/Request.php:217
+#: src/Demo/Demo.php:169
+#: src/Demo/Demo.php:201
+#: src/Demo/Demo.php:216
+#: src/Demo/Demo.php:227
+msgid "This action requires a form submission."
+msgstr ""
+
+#: src/Admin/PageSections.php:256
+msgid "Unknown page."
+msgstr ""
+
+#: src/Admin/PageSections.php:262
+#: src/Admin/ScreenPage.php:82
+msgid "Nothing was saved: the form was cut off by the server (PHP max_input_vars). Ask your host to raise max_input_vars, or split long lists."
+msgstr ""
+
+#: src/Admin/PageSections.php:264
+msgid "The sections were not saved: the page was changed somewhere else while this screen was open. The current version is shown below; make your changes again and save."
+msgstr ""
+
+#: src/Admin/PageSections.php:268
+#: src/Admin/ScreenPage.php:88
+msgid "No changes to save."
+msgstr ""
+
+#: src/Admin/PageSections.php:271
+msgid "Page sections saved."
+msgstr ""
+
+#: src/Admin/PageSections.php:303
+#: src/Admin/ScreenPage.php:76
+msgid "Unknown screen."
+msgstr ""
+
+#: src/Admin/PageSections.php:325
+msgid "The page was created."
+msgstr ""
+
+#: src/Blocks/Registry.php:56
+msgid "Content area"
+msgstr ""
+
+#: src/Blocks/Registry.php:57
+msgid "Standard blocks (paragraphs, headings, lists, tables...) inside a section."
+msgstr ""
+
+#: src/Blocks/Registry.php:69
+#: src/Catalog/Settings.php:267
+#: src/Typography/Typography.php:162
+msgid "Style"
+msgstr ""
+
+#: src/Blocks/Registry.php:72
+msgid "Plain"
+msgstr ""
+
+#: src/Blocks/Registry.php:73
+msgid "In a card"
+msgstr ""
+
+#: src/Blocks/Registry.php:84
+msgid "Imprint table"
+msgstr ""
+
+#: src/Blocks/Registry.php:85
+msgid "Company details from Candar > Company details (legal name, address, registry, tax, contact). Always up to date."
+msgstr ""
+
+#: src/Blocks/Registry.php:97
+msgid "Cookie table"
+msgstr ""
+
+#: src/Blocks/Registry.php:98
+msgid "Cookies the site uses and the cookie settings button (Candar > Legal pages > Cookie consent)."
+msgstr ""
+
+#. translators: %s: template path.
+#: src/Blocks/Registry.php:309
+#, php-format
+msgid "The theme has no template for this block (%s)."
+msgstr ""
+
+#: src/Blocks/Registry.php:312
+msgid "This section shows nothing with the current settings."
+msgstr ""
+
+#: src/Blocks/Registry.php:315
+msgid "Hidden section: not shown on the site."
+msgstr ""
+
+#: src/Catalog/Catalog.php:84
+#: src/Catalog/Settings.php:45
+msgid "Catalog"
+msgstr ""
+
+#: src/Catalog/Compare.php:173
+#: src/Catalog/Settings.php:97
+msgid "Price"
+msgstr ""
+
+#: src/Catalog/Compare.php:176
+#: src/Catalog/Settings.php:167
+#: src/Catalog/Settings.php:168
+msgid "Stock"
+msgstr ""
+
+#: src/Catalog/Compare.php:186
+msgid "Model code"
+msgstr ""
+
+#: src/Catalog/Compare.php:193
+msgid "Series"
+msgstr ""
+
+#: src/Catalog/Compare.php:198
+#: src/Catalog/ProductFields.php:96
+#: src/Catalog/ProductFields.php:101
+msgid "Key features"
+msgstr ""
+
+#: src/Catalog/Compare.php:243
+#: src/Catalog/ProductFields.php:125
+#: src/Catalog/ProductFields.php:130
+msgid "Specifications"
+msgstr ""
+
+#: src/Catalog/Compare.php:259
+msgid "Attributes"
+msgstr ""
+
+#: src/Catalog/ProductFields.php:59
+msgid "Overview"
+msgstr ""
+
+#: src/Catalog/ProductFields.php:64
+msgid "Series line"
+msgstr ""
+
+#: src/Catalog/ProductFields.php:65
+msgid "The line above the product name, e.g. \"PowerEdge R760 Series\"."
+msgstr ""
+
+#: src/Catalog/ProductFields.php:69
+msgid "Extra model code"
+msgstr ""
+
+#: src/Catalog/ProductFields.php:70
+msgid "A barebone or ordering code next to the model code. The model code itself is the SKU (Inventory tab)."
+msgstr ""
+
+#: src/Catalog/ProductFields.php:74
+msgid "Card features"
+msgstr ""
+
+#. translators: %d: number of lines.
+#: src/Catalog/ProductFields.php:76
+#, php-format
+msgid "Short lines on product cards; the first %d are shown. Empty = the visible attributes."
+msgstr ""
+
+#: src/Catalog/ProductFields.php:77
+msgid "Add line"
+msgstr ""
+
+#: src/Catalog/ProductFields.php:88
+#: src/Catalog/Settings.php:124
+#: src/Legal/Legal.php:209
+msgid "Text"
+msgstr ""
+
+#: src/Catalog/ProductFields.php:102
+msgid "Names come from Candar > Catalog > Lists; you can also type a new one."
+msgstr ""
+
+#: src/Catalog/ProductFields.php:103
+msgid "Add feature"
+msgstr ""
+
+#: src/Catalog/ProductFields.php:110
+msgid "Feature"
+msgstr ""
+
+#: src/Catalog/ProductFields.php:117
+#: src/Catalog/ProductFields.php:151
+msgid "Value"
+msgstr ""
+
+#: src/Catalog/ProductFields.php:131
+msgid "A new row takes the group of the row above. Paste: one row per line, \"# Group\" lines start a group, columns separated by a tab, \" | \" or \": \"."
+msgstr ""
+
+#: src/Catalog/ProductFields.php:132
+msgid "Add row"
+msgstr ""
+
+#: src/Catalog/ProductFields.php:139
+msgid "Group"
+msgstr ""
+
+#: src/Catalog/ProductFields.php:146
+msgid "Specification"
+msgstr ""
+
+#: src/Catalog/ProductFields.php:159
+#: src/Catalog/ProductFields.php:164
+msgid "Documents"
+msgstr ""
+
+#: src/Catalog/ProductFields.php:165
+msgid "Data sheets, manuals, certificates. An empty title uses the file title."
+msgstr ""
+
+#: src/Catalog/ProductFields.php:166
+msgid "Add document"
+msgstr ""
+
+#: src/Catalog/ProductFields.php:171
+#: src/Legal/Legal.php:206
+msgid "Title"
+msgstr ""
+
+#: src/Catalog/ProductFields.php:176
+msgid "File"
+msgstr ""
+
+#. translators: %s: default currency code.
+#: src/Catalog/ProductFields.php:290
+#, php-format
+msgid "Default (%s)"
+msgstr ""
+
+#: src/Catalog/ProductFields.php:292
+msgid "Currency"
+msgstr ""
+
+#. translators: %d: number of products.
+#: src/Catalog/ProductFields.php:373
+#, php-format
+msgid "The new name was also written to %d product."
+msgid_plural "The new name was also written to %d products."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Catalog/Settings.php:46
+msgid "Prices, stock labels, badges, compare and filters of the product catalog. These settings belong to the site and stay when you switch between Candar Store themes."
+msgstr ""
+
+#: src/Catalog/Settings.php:60
+#: src/Catalog/Settings.php:61
+msgid "Prices"
+msgstr ""
+
+#: src/Catalog/Settings.php:66
+msgid "Default currency"
+msgstr ""
+
+#: src/Catalog/Settings.php:67
+msgid "For products without their own currency (Product data > General, next to the price). No exchange rates: the price is shown as entered."
+msgstr ""
+
+#: src/Catalog/Settings.php:73
+msgid "Format"
+msgstr ""
+
+#: src/Catalog/Settings.php:74
+msgid "Thousand and decimal separators come from WooCommerce > Settings > General."
+msgstr ""
+
+#: src/Catalog/Settings.php:85
+msgid "Decimals"
+msgstr ""
+
+#: src/Catalog/Settings.php:87
+msgid "Only when the price has them"
+msgstr ""
+
+#: src/Catalog/Settings.php:88
+msgid "None"
+msgstr ""
+
+#: src/Catalog/Settings.php:89
+msgid "Two"
+msgstr ""
+
+#: src/Catalog/Settings.php:95
+msgid "Label"
+msgstr ""
+
+#: src/Catalog/Settings.php:96
+msgid "Shown before the price. Empty = no label."
+msgstr ""
+
+#: src/Catalog/Settings.php:101
+msgid "Suffix"
+msgstr ""
+
+#: src/Catalog/Settings.php:102
+msgid "After the price on product pages, e.g. \"+ VAT\". Empty = none."
+msgstr ""
+
+#: src/Catalog/Settings.php:103
+msgid "+ VAT"
+msgstr ""
+
+#: src/Catalog/Settings.php:107
+msgid "Suffix on cards"
+msgstr ""
+
+#: src/Catalog/Settings.php:108
+msgid "Show the suffix on product cards too"
+msgstr ""
+
+#: src/Catalog/Settings.php:113
+#: src/Catalog/Settings.php:180
+msgid "Product cards"
+msgstr ""
+
+#: src/Catalog/Settings.php:114
+msgid "Show prices on product cards"
+msgstr ""
+
+#: src/Catalog/Settings.php:120
+msgid "Products without a price"
+msgstr ""
+
+#: src/Catalog/Settings.php:125
+msgid "Show a text where the price would be"
+msgstr ""
+
+#: src/Catalog/Settings.php:130
+msgid "Text for products without a price"
+msgstr ""
+
+#: src/Catalog/Settings.php:131
+msgid "Call for price"
+msgstr ""
+
+#: src/Catalog/Settings.php:138
+msgid "Price note"
+msgstr ""
+
+#: src/Catalog/Settings.php:139
+msgid "A short note under the price on product pages, e.g. \"Prices change with the configuration.\""
+msgstr ""
+
+#: src/Catalog/Settings.php:143
+msgid "Note"
+msgstr ""
+
+#: src/Catalog/Settings.php:148
+msgid "Show it"
+msgstr ""
+
+#: src/Catalog/Settings.php:150
+msgid "On products with a price"
+msgstr ""
+
+#: src/Catalog/Settings.php:151
+msgid "On every product"
+msgstr ""
+
+#: src/Catalog/Settings.php:152
+msgid "Never"
+msgstr ""
+
+#: src/Catalog/Settings.php:170
+msgid "\"Ask for stock\" is an extra stock status (Product data > Inventory). When \"Manage stock\" is on, the status follows the quantity."
+msgstr ""
+
+#: src/Catalog/Settings.php:174
+msgid "Product pages"
+msgstr ""
+
+#: src/Catalog/Settings.php:175
+msgid "Show the stock status on product pages"
+msgstr ""
+
+#: src/Catalog/Settings.php:181
+msgid "Show the stock status on product cards"
+msgstr ""
+
+#: src/Catalog/Settings.php:186
+#: src/Catalog/Settings.php:214
+#: src/Catalog/Settings.php:215
+#: src/Catalog/Stock.php:34
+#: src/Catalog/Stock.php:46
+msgid "Ask for stock"
+msgstr ""
+
+#: src/Catalog/Settings.php:187
+msgid "Show the \"Ask for stock\" status"
+msgstr ""
+
+#: src/Catalog/Settings.php:188
+msgid "Off = no stock line for products with this status."
+msgstr ""
+
+#: src/Catalog/Settings.php:193
+#: src/Catalog/Settings.php:194
+msgid "In stock"
+msgstr ""
+
+#: src/Catalog/Settings.php:200
+#: src/Catalog/Settings.php:201
+msgid "Out of stock"
+msgstr ""
+
+#: src/Catalog/Settings.php:207
+#: src/Catalog/Settings.php:208
+msgid "On backorder"
+msgstr ""
+
+#: src/Catalog/Settings.php:221
+msgid "Low stock"
+msgstr ""
+
+#. translators: %d stays as it is; it is replaced by the quantity on the site.
+#: src/Catalog/Settings.php:223
+#, php-format
+msgid "%d = quantity. Used when \"Manage stock\" is on and the quantity is at or under the low stock threshold."
+msgstr ""
+
+#. translators: %d: quantity left in stock.
+#: src/Catalog/Settings.php:225
+#, php-format
+msgid "Only %d left"
+msgstr ""
+
+#: src/Catalog/Settings.php:238
+msgid "Rounded corners"
+msgstr ""
+
+#: src/Catalog/Settings.php:239
+msgid "Square corners"
+msgstr ""
+
+#: src/Catalog/Settings.php:240
+msgid "Pill"
+msgstr ""
+
+#: src/Catalog/Settings.php:241
+msgid "Cut corners"
+msgstr ""
+
+#: src/Catalog/Settings.php:242
+msgid "Arrow"
+msgstr ""
+
+#: src/Catalog/Settings.php:243
+msgid "Flag"
+msgstr ""
+
+#: src/Catalog/Settings.php:253
+#: src/Catalog/Settings.php:254
+msgid "Badges"
+msgstr ""
+
+#: src/Catalog/Settings.php:256
+msgid "Badges come from product tags (Products > Tags). Each tag in the list below gets its own name, color and shape; other tags use \"Other tags\"."
+msgstr ""
+
+#: src/Catalog/Settings.php:260
+#: src/Catalog/Settings.php:346
+msgid "Shape"
+msgstr ""
+
+#: src/Catalog/Settings.php:269
+msgid "Filled"
+msgstr ""
+
+#: src/Catalog/Settings.php:270
+msgid "Light background"
+msgstr ""
+
+#: src/Catalog/Settings.php:271
+msgid "Outline"
+msgstr ""
+
+#: src/Catalog/Settings.php:278
+msgid "At most on cards"
+msgstr ""
+
+#: src/Catalog/Settings.php:279
+msgid "0 = no badges on cards."
+msgstr ""
+
+#: src/Catalog/Settings.php:287
+msgid "At most on product pages"
+msgstr ""
+
+#: src/Catalog/Settings.php:288
+msgid "0 = no badges on product pages."
+msgstr ""
+
+#: src/Catalog/Settings.php:296
+msgid "Letters"
+msgstr ""
+
+#: src/Catalog/Settings.php:297
+msgid "CAPITAL LETTERS"
+msgstr ""
+
+#: src/Catalog/Settings.php:303
+#: src/Typography/Typography.php:155
+msgid "Weight"
+msgstr ""
+
+#: src/Catalog/Settings.php:304
+msgid "Bold"
+msgstr ""
+
+#: src/Catalog/Settings.php:311
+#: src/Catalog/Settings.php:316
+msgid "Badge list"
+msgstr ""
+
+#: src/Catalog/Settings.php:312
+msgid "The order sets which badge comes first when a product has several. An empty name uses the tag name."
+msgstr ""
+
+#: src/Catalog/Settings.php:317
+msgid "Add badge"
+msgstr ""
+
+#: src/Catalog/Settings.php:323
+msgid "Product tag"
+msgstr ""
+
+#: src/Catalog/Settings.php:329
+msgid "Name (empty = tag name)"
+msgstr ""
+
+#: src/Catalog/Settings.php:334
+#: src/Catalog/Settings.php:365
+#: src/Catalog/Settings.php:399
+msgid "Color"
+msgstr ""
+
+#: src/Catalog/Settings.php:340
+#: src/Catalog/Settings.php:372
+#: src/Catalog/Settings.php:406
+msgid "Text color"
+msgstr ""
+
+#: src/Catalog/Settings.php:355
+#: src/Catalog/Settings.php:359
+msgid "Other tags"
+msgstr ""
+
+#: src/Catalog/Settings.php:360
+msgid "Show tags that are not in the list as badges too"
+msgstr ""
+
+#: src/Catalog/Settings.php:380
+#: src/Catalog/Settings.php:385
+msgid "Sale badge"
+msgstr ""
+
+#: src/Catalog/Settings.php:381
+msgid "Added to products with a sale price, without a tag. If the product also has the same tag, the badge appears once."
+msgstr ""
+
+#: src/Catalog/Settings.php:386
+msgid "Add a badge to products on sale"
+msgstr ""
+
+#: src/Catalog/Settings.php:392
+msgid "Sale"
+msgstr ""
+
+#: src/Catalog/Settings.php:422
+#: src/Catalog/Settings.php:423
+#: templates/compare-page.php:21
+msgid "Compare"
+msgstr ""
+
+#: src/Catalog/Settings.php:425
+msgid "Visitors compare up to 4 products of the same category side by side. The choice is kept in the browser."
+msgstr ""
+
+#: src/Catalog/Settings.php:429
+msgid "Compare page"
+msgstr ""
+
+#: src/Catalog/Settings.php:430
+msgid "The table appears under the content of this page. Without a page there is no compare button."
+msgstr ""
+
+#: src/Catalog/Settings.php:434
+msgid "\"Same category\" rule"
+msgstr ""
+
+#: src/Catalog/Settings.php:435
+msgid "Main category: products under Switches can be compared with each other (PoE and L3 switches), but not with wireless products. Own category: only products of the same lowest category."
+msgstr ""
+
+#: src/Catalog/Settings.php:437
+msgid "Same main category (recommended)"
+msgstr ""
+
+#: src/Catalog/Settings.php:438
+msgid "Same own category"
+msgstr ""
+
+#: src/Catalog/Settings.php:444
+msgid "Message: another category"
+msgstr ""
+
+#: src/Catalog/Settings.php:445
+msgid "Only products of the same category can be compared. The list started again with this product."
+msgstr ""
+
+#: src/Catalog/Settings.php:450
+msgid "Message: list full"
+msgstr ""
+
+#: src/Catalog/Settings.php:451
+msgid "You can compare up to 4 products."
+msgstr ""
+
+#: src/Catalog/Settings.php:456
+msgid "Message: fewer than two"
+msgstr ""
+
+#: src/Catalog/Settings.php:457
+msgid "Choose at least two products to compare."
+msgstr ""
+
+#: src/Catalog/Settings.php:471
+#: src/Catalog/Settings.php:472
+#: src/Catalog/TermFields.php:104
+msgid "Filters"
+msgstr ""
+
+#: src/Catalog/Settings.php:474
+msgid "Filters use the global product attributes (Products > Attributes). The filter layout of a category is set on its edit screen (Products > Categories > Edit > Filters). A subcategory without a layout uses the nearest parent layout."
+msgstr ""
+
+#: src/Catalog/Settings.php:478
+msgid "Without a layout"
+msgstr ""
+
+#: src/Catalog/Settings.php:479
+msgid "Categories without a layout show all attributes used in them"
+msgstr ""
+
+#: src/Catalog/Settings.php:480
+msgid "Off = no filters in those categories."
+msgstr ""
+
+#: src/Catalog/Settings.php:485
+msgid "Shop page"
+msgstr ""
+
+#: src/Catalog/Settings.php:486
+msgid "Show a category filter on the shop page"
+msgstr ""
+
+#: src/Catalog/Settings.php:491
+msgid "Stock filter"
+msgstr ""
+
+#: src/Catalog/Settings.php:492
+msgid "Add an \"In stock only\" filter"
+msgstr ""
+
+#: src/Catalog/Settings.php:493
+msgid "Shown first on the shop page and in every category with filters."
+msgstr ""
+
+#: src/Catalog/Settings.php:498
+msgid "Text of the stock filter"
+msgstr ""
+
+#: src/Catalog/Settings.php:499
+msgid "In stock only"
+msgstr ""
+
+#: src/Catalog/Settings.php:505
+msgid "Title of the category filter"
+msgstr ""
+
+#: src/Catalog/Settings.php:506
+msgid "Category"
+msgstr ""
+
+#: src/Catalog/Settings.php:521
+#: src/Catalog/Settings.php:522
+msgid "Lists"
+msgstr ""
+
+#: src/Catalog/Settings.php:524
+msgid "Names offered in the product fields. Renaming an entry also renames it in every product."
+msgstr ""
+
+#: src/Catalog/Settings.php:528
+msgid "Key feature names"
+msgstr ""
+
+#: src/Catalog/Settings.php:529
+msgid "Product data > Key features, e.g. Ports, Speed, Power."
+msgstr ""
+
+#: src/Catalog/Settings.php:533
+msgid "Specification groups"
+msgstr ""
+
+#: src/Catalog/Settings.php:534
+msgid "Product data > Specifications, e.g. Processor, Memory, Network. The icon appears next to the group title."
+msgstr ""
+
+#: src/Catalog/Settings.php:548
+#: src/Catalog/Settings.php:549
+msgid "Addresses"
+msgstr ""
+
+#: src/Catalog/Settings.php:554
+msgid "Short category addresses"
+msgstr ""
+
+#: src/Catalog/Settings.php:555
+msgid "Use /switches/ instead of /product-category/switches/"
+msgstr ""
+
+#: src/Catalog/Settings.php:556
+msgid "Old addresses move to the short ones with a permanent (301) redirect. Needs pretty permalinks (Settings > Permalinks). The product base is set in Settings > Permalinks."
+msgstr ""
+
+#: src/Catalog/Settings.php:606
+msgid "Filter index"
+msgstr ""
+
+#. translators: %s: number of products.
+#: src/Catalog/Settings.php:611
+#, php-format
+msgid "Ready: %s product."
+msgid_plural "Ready: %s products."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Catalog/Settings.php:616
+msgid "Being built in the background while you use the admin screens."
+msgstr ""
+
+#: src/Catalog/Settings.php:618
+msgid "The index updates itself when a product changes. Rebuild it only after a large import made outside WordPress."
+msgstr ""
+
+#: src/Catalog/Settings.php:622
+msgid "Rebuild the index"
+msgstr ""
+
+#: src/Catalog/Settings.php:636
+msgid "The filter index was rebuilt."
+msgstr ""
+
+#: src/Catalog/Settings.php:636
+msgid "The filter index is being rebuilt; it finishes in the background."
+msgstr ""
+
+#. translators: %s: comma separated addresses.
+#: src/Catalog/Settings.php:659
+#, php-format
+msgid "These short category addresses are also page addresses; the category opens instead of the page: %s. Change the category or the page slug."
+msgstr ""
+
+#: src/Catalog/TermFields.php:52
+msgid "Filter layout"
+msgstr ""
+
+#: src/Catalog/TermFields.php:53
+msgid "Order = order in the filter panel (drag the rows). Empty = the parent category layout is used. Only values used by products of this category appear."
+msgstr ""
+
+#: src/Catalog/TermFields.php:54
+msgid "Add filter"
+msgstr ""
+
+#: src/Catalog/TermFields.php:60
+msgid "Attribute"
+msgstr ""
+
+#: src/Catalog/TermFields.php:66
+msgid "Title (empty = attribute name)"
+msgstr ""
+
+#: src/Catalog/TermFields.php:71
+#: src/Catalog/TermFields.php:72
+msgid "Several choices"
+msgstr ""
+
+#: src/Catalog/TermFields.php:78
+#: views/admin/page-sections.php:92
+msgid "Open"
+msgstr ""
+
+#: src/Catalog/TermFields.php:79
+msgid "Starts open"
+msgstr ""
+
+#: src/Catalog/TermFields.php:84
+#: src/Catalog/TermFields.php:85
+msgid "Main filter"
+msgstr ""
+
+#: src/Catalog/TermFields.php:197
+msgid "This category has no layout of its own; the nearest parent layout is used."
+msgstr ""
+
+#: src/Catalog/TermFields.php:213
+msgid "More fields (category page and filters) appear after you add the category, on its edit screen."
+msgstr ""
+
+#. translators: %s: content type name (singular).
+#: src/Content/PostTypes.php:76
+#, php-format
+msgid "Add %s"
+msgstr ""
+
+#. translators: %s: content type name (singular).
+#: src/Content/PostTypes.php:78
+#, php-format
+msgid "Edit %s"
+msgstr ""
+
+#: src/Core/IconsScreen.php:87
+msgid "Icons"
+msgstr ""
+
+#: src/Core/IconsScreen.php:88
+msgid "Your own icons: pick a Font Awesome icon or upload a small PNG, WebP or SVG image. They come first in every icon picker. SVG files are cleaned when uploaded (scripts and outside links are removed)."
+msgstr ""
+
+#: src/Core/IconsScreen.php:97
+msgid "Add icon"
+msgstr ""
+
+#: src/Core/IconsScreen.php:108
+msgid "Key"
+msgstr ""
+
+#: src/Core/IconsScreen.php:109
+msgid "Filled in from the name when saved. Places that use the icon keep working as long as the key stays the same."
+msgstr ""
+
+#: src/Core/IconsScreen.php:110
+msgid "From the name"
+msgstr ""
+
+#: src/Core/IconsScreen.php:115
+msgid "Font Awesome icon"
+msgstr ""
+
+#: src/Core/IconsScreen.php:120
+msgid "Or an image (PNG, WebP, SVG)"
+msgstr ""
+
+#: src/Core/Notices.php:53
+msgid "The active theme needs a newer version of Candar Toolkit. Theme screens and blocks are turned off until you update the plugin."
+msgstr ""
+
+#. translators: %d: number of further errors.
+#: src/Core/Notices.php:63
+#, php-format
+msgid "and %d more"
+msgstr ""
+
+#: src/Core/Notices.php:65
+msgid "Candar Toolkit: the theme definition has problems."
+msgstr ""
+
+#: src/Core/Notices.php:65
+msgid "These parts were skipped; the rest of the site works."
+msgstr ""
+
+#. translators: %d: number of values updated.
+#: src/Core/Options.php:298
+#, php-format
+msgid "The renamed list entry was updated in %d place."
+msgid_plural "The renamed list entries were updated in %d places."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: post ID.
+#: src/Core/Sources.php:182
+#, php-format
+msgid "(no title) #%d"
+msgstr ""
+
+#: src/Core/Svg.php:78
+msgid "Only administrators can upload SVG files."
+msgstr ""
+
+#: src/Core/Svg.php:85
+msgid "This SVG file could not be cleaned safely (larger than 512 KB, broken or with unsupported content)."
+msgstr ""
+
+#: src/Demo/Demo.php:57
+msgid "Candar Demo Import"
+msgstr ""
+
+#: src/Demo/Demo.php:86
+msgid "Tick the box to confirm that demo content may be added next to your existing content."
+msgstr ""
+
+#: src/Demo/Demo.php:87
+msgid "Remove all demo content and restore the settings the demo changed? Content you added yourself is kept."
+msgstr ""
+
+#: src/Demo/Demo.php:88
+msgid "Starting..."
+msgstr ""
+
+#: src/Demo/Demo.php:89
+msgid "Removing demo content..."
+msgstr ""
+
+#: src/Demo/Demo.php:90
+msgid "Demo content imported."
+msgstr ""
+
+#: src/Demo/Demo.php:91
+#: src/Demo/Demo.php:147
+msgid "Demo content removed."
+msgstr ""
+
+#: src/Demo/Demo.php:92
+msgid "The import stopped:"
+msgstr ""
+
+#: src/Demo/Demo.php:93
+msgid "The connection to your site was interrupted. Click Continue to resume."
+msgstr ""
+
+#: src/Demo/Demo.php:94
+#: views/admin/demo.php:75
+msgid "Continue"
+msgstr ""
+
+#: src/Demo/Demo.php:95
+#: views/admin/demo.php:76
+msgid "Show the result"
+msgstr ""
+
+#: src/Demo/Demo.php:147
+msgid "Part of the demo content was removed. Click Remove again to finish."
+msgstr ""
+
+#: src/Demo/Demo.php:174
+msgid "No demo is available for this theme version. Reload the page and try again."
+msgstr ""
+
+#: src/Demo/Demo.php:177
+msgid "The requirements for this demo are not met."
+msgstr ""
+
+#: src/Demo/Demo.php:180
+msgid "Your site already has content. Confirm that demo content may be added next to it."
+msgstr ""
+
+#: src/Demo/Demo.php:190
+#: src/Demo/Importer.php:304
+msgid "Downloading the demo file..."
+msgstr ""
+
+#. translators: %s: theme name.
+#: src/Demo/Demo.php:248
+#, php-format
+msgid "Demo content for %s can be imported with one click."
+msgstr ""
+
+#: src/Demo/Demo.php:249
+msgid "Appearance > Candar Demo Import"
+msgstr ""
+
+#: src/Demo/Demo.php:251
+msgid "Dismiss"
+msgstr ""
+
+#: src/Demo/Importer.php:159
+msgid "Demo content is already imported. Remove it first."
+msgstr ""
+
+#: src/Demo/Importer.php:162
+msgid "Another import is running. Try again in a few minutes."
+msgstr ""
+
+#: src/Demo/Importer.php:205
+msgid "There is no import in progress."
+msgstr ""
+
+#: src/Demo/Importer.php:210
+msgid "The active theme changed. The import was cancelled."
+msgstr ""
+
+#: src/Demo/Importer.php:213
+msgid "Another import step is running. Try again in a few minutes."
+msgstr ""
+
+#: src/Demo/Importer.php:239
+msgid "Done."
+msgstr ""
+
+#: src/Demo/Importer.php:305
+msgid "Downloading images..."
+msgstr ""
+
+#: src/Demo/Importer.php:306
+msgid "Categories, tags and attributes..."
+msgstr ""
+
+#: src/Demo/Importer.php:307
+msgid "Contact form..."
+msgstr ""
+
+#: src/Demo/Importer.php:308
+msgid "Creating pages, products and posts..."
+msgstr ""
+
+#: src/Demo/Importer.php:309
+msgid "Filling in content and product data..."
+msgstr ""
+
+#: src/Demo/Importer.php:310
+msgid "Menus..."
+msgstr ""
+
+#: src/Demo/Importer.php:311
+msgid "Widgets..."
+msgstr ""
+
+#: src/Demo/Importer.php:312
+msgid "Settings..."
+msgstr ""
+
+#: src/Demo/Importer.php:313
+msgid "Home page and blog page..."
+msgstr ""
+
+#: src/Demo/Importer.php:314
+msgid "Finishing..."
+msgstr ""
+
+#. translators: 1: step name, 2: items done, 3: total items.
+#: src/Demo/Importer.php:319
+#, php-format
+msgid "%1$s %2$d / %3$d"
+msgstr ""
+
+#: src/Demo/Importer.php:406
+msgid "The demo file address is not valid."
+msgstr ""
+
+#: src/Demo/Importer.php:413
+msgid "The demo file does not match its checksum. Nothing was imported."
+msgstr ""
+
+#: src/Demo/Importer.php:417
+msgid "The demo file is not valid for this theme."
+msgstr ""
+
+#: src/Demo/Importer.php:427
+msgid "The demo has too many images."
+msgstr ""
+
+#: src/Demo/Importer.php:434
+msgid "The demo images are too large in total."
+msgstr ""
+
+#: src/Demo/Importer.php:467
+msgid "Media functions are not available; run the import from Appearance > Candar Demo Import."
+msgstr ""
+
+#. translators: %s: image key in the demo package.
+#: src/Demo/Importer.php:493
+#, php-format
+msgid "Image skipped: %s"
+msgstr ""
+
+#. translators: %s: taxonomy name.
+#: src/Demo/Importer.php:556
+#, php-format
+msgid "Taxonomy skipped: %s"
+msgstr ""
+
+#. translators: %s: item type and slug.
+#: src/Demo/Importer.php:736
+#, php-format
+msgid "Item skipped: %s"
+msgstr ""
+
+#. translators: 1: taxonomy, 2: term slug.
+#: src/Demo/Importer.php:855
+#, php-format
+msgid "Term not found: %1$s %2$s"
+msgstr ""
+
+#. translators: %s: product SKU.
+#: src/Demo/Importer.php:922
+#, php-format
+msgid "SKU already used: %s"
+msgstr ""
+
+#. translators: %s: menu location.
+#: src/Demo/Importer.php:1015
+#, php-format
+msgid "Menu location not found: %s"
+msgstr ""
+
+#. translators: 1: menu name, 2: menu location.
+#: src/Demo/Importer.php:1021
+#, php-format
+msgid "Menu \"%1$s\" was created but not assigned: the location \"%2$s\" already has a menu."
+msgstr ""
+
+#. translators: %s: menu item reference.
+#: src/Demo/Importer.php:1083
+#, php-format
+msgid "Menu item skipped: %s"
+msgstr ""
+
+#. translators: %s: widget area id.
+#: src/Demo/Importer.php:1115
+#, php-format
+msgid "Widget area not found: %s"
+msgstr ""
+
+#. translators: %s: settings screen id.
+#: src/Demo/Importer.php:1149
+#, php-format
+msgid "Settings screen not found: %s"
+msgstr ""
+
+#: src/Demo/Importer.php:1158
+msgid "Catalog settings skipped (WooCommerce or the catalog feature is off)."
+msgstr ""
+
+#. translators: %s: form plugin name.
+#: src/Demo/Importer.php:1202
+#, php-format
+msgid "The contact form could not be created in %s."
+msgstr ""
+
+#. translators: %s: Customizer setting id.
+#: src/Demo/Importer.php:1366
+#: src/Demo/Importer.php:1373
+#, php-format
+msgid "Appearance setting skipped: %s"
+msgstr ""
+
+#. translators: %s: legal page type.
+#: src/Demo/Importer.php:1400
+#, php-format
+msgid "Legal page skipped: %s"
+msgstr ""
+
+#. translators: 1: screen id, 2: field key.
+#: src/Demo/Importer.php:1441
+#, php-format
+msgid "Setting skipped: %1$s > %2$s"
+msgstr ""
+
+#. translators: %s: company field key.
+#: src/Demo/Importer.php:1495
+#, php-format
+msgid "Company field skipped: %s"
+msgstr ""
+
+#. translators: %s: symbolic reference from the demo package.
+#: src/Demo/Refs.php:77
+#, php-format
+msgid "Reference not found: %s"
+msgstr ""
+
+#. translators: %s: block name.
+#: src/Demo/Refs.php:191
+#, php-format
+msgid "Block skipped (not allowed): %s"
+msgstr ""
+
+#. translators: 1: HTTP status code, 2: address.
+#: src/Demo/Source.php:165
+#: src/Demo/Source.php:208
+#, php-format
+msgid "The server answered %1$d for %2$s."
+msgstr ""
+
+#. translators: %s: address.
+#: src/Demo/Source.php:170
+#: src/Demo/Source.php:211
+#, php-format
+msgid "The file is too large: %s"
+msgstr ""
+
+#: src/Demo/Source.php:188
+msgid "Could not create a temporary file."
+msgstr ""
+
+#: src/Demo/Source.php:235
+msgid "The active theme has no Candar demo content."
+msgstr ""
+
+#: src/Demo/Source.php:306
+msgid "The demo list (manifest.json) is not valid."
+msgstr ""
+
+#. translators: %s: version number.
+#: src/Demo/Source.php:461
+#, php-format
+msgid "WordPress %s or newer"
+msgstr ""
+
+#. translators: %s: version number.
+#: src/Demo/Source.php:465
+#, php-format
+msgid "PHP %s or newer"
+msgstr ""
+
+#. translators: %s: plugin name or slug.
+#: src/Demo/Source.php:470
+#, php-format
+msgid "Active plugin: %s"
+msgstr ""
+
+#: src/Legal/Company.php:103
+msgid "Used in the legal pages, the imprint table and, if the theme asks for it, in the header, footer and contact sections. Empty fields are left out."
+msgstr ""
+
+#: src/Legal/Company.php:107
+msgid "Company"
+msgstr ""
+
+#: src/Legal/Company.php:109
+#: src/Legal/Cookie.php:190
+msgid "Legal name"
+msgstr ""
+
+#: src/Legal/Company.php:109
+msgid "Full name as registered, e.g. \"Example Teknoloji Ltd. Şti.\""
+msgstr ""
+
+#: src/Legal/Company.php:110
+msgid "Short name"
+msgstr ""
+
+#: src/Legal/Company.php:113
+#: src/Legal/Cookie.php:191
+#: src/Security/Security.php:156
+msgid "Address"
+msgstr ""
+
+#: src/Legal/Company.php:116
+#: src/Legal/Cookie.php:192
+msgid "Trade registry number"
+msgstr ""
+
+#: src/Legal/Company.php:117
+#: src/Legal/Cookie.php:193
+msgid "MERSIS number"
+msgstr ""
+
+#: src/Legal/Company.php:118
+#: src/Legal/Cookie.php:194
+msgid "Tax office"
+msgstr ""
+
+#: src/Legal/Company.php:119
+#: src/Legal/Cookie.php:195
+msgid "Tax number"
+msgstr ""
+
+#: src/Legal/Company.php:123
+msgid "Contact"
+msgstr ""
+
+#: src/Legal/Company.php:128
+#: src/Legal/Cookie.php:197
+msgid "Email"
+msgstr ""
+
+#: src/Legal/Company.php:133
+msgid "Email for data requests"
+msgstr ""
+
+#: src/Legal/Company.php:134
+msgid "Where people send requests about their personal data (KVKK / GDPR). Empty = the email above."
+msgstr ""
+
+#: src/Legal/Company.php:139
+#: src/Legal/Cookie.php:198
+msgid "Company website"
+msgstr ""
+
+#: src/Legal/Company.php:140
+msgid "If the company has a main website other than this one."
+msgstr ""
+
+#: src/Legal/Company.php:143
+msgid "Name of this site"
+msgstr ""
+
+#: src/Legal/Company.php:143
+msgid "Empty = the domain name."
+msgstr ""
+
+#: src/Legal/Company.php:147
+msgid "Brands"
+msgstr ""
+
+#: src/Legal/Company.php:149
+msgid "Brands on the site"
+msgstr ""
+
+#: src/Legal/Company.php:149
+msgid "Product brands of other companies shown on the site, separated by commas. Mentioned in the imprint and the disclaimer."
+msgstr ""
+
+#: src/Legal/Company.php:152
+msgid "Brand note"
+msgstr ""
+
+#: src/Legal/Company.php:153
+msgid "A sentence for the imprint, e.g. about being an authorised reseller. {short} = short name."
+msgstr ""
+
+#: src/Legal/Cookie.php:131
+msgid "Close"
+msgstr ""
+
+#: src/Legal/Cookie.php:132
+#: templates/blocks/cookie-table.php:13
+msgid "Necessary"
+msgstr ""
+
+#: src/Legal/Cookie.php:133
+msgid "Needed for the site to work and to remember your choice. Always on."
+msgstr ""
+
+#: src/Legal/Cookie.php:134
+#: templates/blocks/cookie-table.php:14
+msgid "Analytics"
+msgstr ""
+
+#: src/Legal/Cookie.php:135
+msgid "Shows us how the site is used (Google Analytics). Data goes to Google."
+msgstr ""
+
+#: src/Legal/Cookie.php:147
+msgid "This site"
+msgstr ""
+
+#: src/Legal/Cookie.php:150
+msgid "Stores your cookie choice"
+msgstr ""
+
+#: src/Legal/Cookie.php:150
+msgid "180 days"
+msgstr ""
+
+#: src/Legal/Cookie.php:152
+msgid "Stores your cookie choices (Complianz)"
+msgstr ""
+
+#: src/Legal/Cookie.php:152
+msgid "365 days"
+msgstr ""
+
+#: src/Legal/Cookie.php:154
+msgid "Checks that the browser accepts cookies (login page only)"
+msgstr ""
+
+#: src/Legal/Cookie.php:154
+msgid "Session"
+msgstr ""
+
+#: src/Legal/Cookie.php:155
+msgid "Keeps site managers logged in (only for users who log in)"
+msgstr ""
+
+#: src/Legal/Cookie.php:155
+msgid "Session or 14 days"
+msgstr ""
+
+#: src/Legal/Cookie.php:156
+msgid "Dashboard preferences of logged-in users"
+msgstr ""
+
+#: src/Legal/Cookie.php:156
+msgid "1 year"
+msgstr ""
+
+#: src/Legal/Cookie.php:159
+msgid "Tells visitors apart (Google Analytics)"
+msgstr ""
+
+#: src/Legal/Cookie.php:159
+#: src/Legal/Cookie.php:160
+msgid "2 years"
+msgstr ""
+
+#: src/Legal/Cookie.php:160
+msgid "Keeps the visit state (Google Analytics)"
+msgstr ""
+
+#: src/Legal/Legal.php:47
+msgid "KVKK notice (Turkey)"
+msgstr ""
+
+#: src/Legal/Legal.php:48
+msgid "Cookie policy"
+msgstr ""
+
+#: src/Legal/Legal.php:49
+msgid "Privacy notice"
+msgstr ""
+
+#: src/Legal/Legal.php:50
+msgid "Imprint"
+msgstr ""
+
+#: src/Legal/Legal.php:51
+msgid "Disclaimer"
+msgstr ""
+
+#: src/Legal/Legal.php:133
+msgid "Keep contact records for (years)"
+msgstr ""
+
+#: src/Legal/Legal.php:141
+msgid "Cookie settings link"
+msgstr ""
+
+#: src/Legal/Legal.php:142
+msgid "Text of the link in the footer that opens the cookie choices."
+msgstr ""
+
+#: src/Legal/Legal.php:143
+msgid "Cookie settings"
+msgstr ""
+
+#: src/Legal/Legal.php:158
+#: views/admin/demo.php:32
+msgid "Legal pages"
+msgstr ""
+
+#: src/Legal/Legal.php:159
+msgid "KVKK notice, cookie policy, privacy notice, imprint and disclaimer, the footer links to them and the cookie consent banner. The page texts are templates: have them checked by a lawyer."
+msgstr ""
+
+#: src/Legal/Legal.php:166
+msgid "Selected and published pages are linked in the footer of Candar themes. Empty = not linked; \"Create pages\" fills in the selection."
+msgstr ""
+
+#: src/Legal/Legal.php:170
+#: src/Legal/Legal.php:171
+msgid "Cookie consent"
+msgstr ""
+
+#: src/Legal/Legal.php:176
+msgid "Consent banner"
+msgstr ""
+
+#: src/Legal/Legal.php:178
+msgid "Automatic: only when Google Analytics is set below"
+msgstr ""
+
+#: src/Legal/Legal.php:179
+msgid "Always"
+msgstr ""
+
+#: src/Legal/Legal.php:180
+msgid "The Complianz plugin handles consent"
+msgstr ""
+
+#: src/Legal/Legal.php:181
+#: src/Security/Security.php:139
+msgid "Off"
+msgstr ""
+
+#: src/Legal/Legal.php:187
+msgid "Google Analytics 4 measurement ID"
+msgstr ""
+
+#: src/Legal/Legal.php:188
+msgid "Analytics loads only after the visitor accepts it. Data then goes to Google. Leave empty if another plugin (Site Kit) adds Analytics."
+msgstr ""
+
+#: src/Legal/Legal.php:195
+msgid "Analytics from another plugin"
+msgstr ""
+
+#: src/Legal/Legal.php:196
+msgid "Another plugin adds Google Analytics (for example Site Kit)"
+msgstr ""
+
+#: src/Legal/Legal.php:197
+msgid "The legal texts and the cookie table then mention analytics cookies."
+msgstr ""
+
+#: src/Legal/Legal.php:203
+msgid "Banner texts"
+msgstr ""
+
+#: src/Legal/Legal.php:206
+msgid "Cookies"
+msgstr ""
+
+#: src/Legal/Legal.php:211
+msgid "We use cookies that the site needs to work. With your permission we also use analytics cookies to see how the site is used."
+msgstr ""
+
+#: src/Legal/Legal.php:214
+msgid "\"Accept\" button"
+msgstr ""
+
+#: src/Legal/Legal.php:214
+msgid "Accept"
+msgstr ""
+
+#: src/Legal/Legal.php:215
+msgid "\"Reject\" button"
+msgstr ""
+
+#: src/Legal/Legal.php:215
+msgid "Reject"
+msgstr ""
+
+#: src/Legal/Legal.php:216
+msgid "\"Preferences\" button"
+msgstr ""
+
+#: src/Legal/Legal.php:216
+msgid "Preferences"
+msgstr ""
+
+#: src/Legal/Legal.php:217
+msgid "\"OK\" button (no analytics)"
+msgstr ""
+
+#: src/Legal/Legal.php:217
+msgid "OK"
+msgstr ""
+
+#: src/Legal/Legal.php:218
+msgid "\"Save\" button"
+msgstr ""
+
+#: src/Legal/Legal.php:218
+msgid "Save choices"
+msgstr ""
+
+#: src/Legal/Legal.php:222
+#: src/Legal/Legal.php:223
+msgid "Create pages"
+msgstr ""
+
+#: src/Legal/Legal.php:225
+msgid "Writes the texts with the details from Company details. Pages edited by hand are not ticked; the old text stays in the page revisions."
+msgstr ""
+
+#: src/Legal/Legal.php:240
+msgid "No page"
+msgstr ""
+
+#: src/Legal/Legal.php:241
+msgid "Demo placeholder"
+msgstr ""
+
+#: src/Legal/Legal.php:242
+msgid "Candar Toolkit text"
+msgstr ""
+
+#: src/Legal/Legal.php:243
+msgid "Edited by hand"
+msgstr ""
+
+#: src/Legal/Legal.php:244
+msgid "Settings changed since written"
+msgstr ""
+
+#: src/Legal/Legal.php:261
+msgid "legal name"
+msgstr ""
+
+#: src/Legal/Legal.php:264
+msgid "email"
+msgstr ""
+
+#. translators: %s: missing fields.
+#: src/Legal/Legal.php:271
+#, php-format
+msgid "Fill in Company details first: %s."
+msgstr ""
+
+#: src/Legal/Legal.php:276
+#: views/admin/layouts.php:43
+#: views/admin/page-sections.php:79
+msgid "Page"
+msgstr ""
+
+#: src/Legal/Legal.php:276
+#: src/Security/Security.php:253
+#: src/Security/Security.php:254
+#: views/admin/layouts.php:43
+msgid "Status"
+msgstr ""
+
+#: src/Legal/Legal.php:287
+msgid "Language of the texts: the site language (Turkish for Turkish sites, English otherwise). The imprint and cookie tables stay up to date by themselves."
+msgstr ""
+
+#: src/Legal/Legal.php:288
+msgid "Save and write the selected pages"
+msgstr ""
+
+#: src/Legal/Legal.php:303
+msgid "No page was selected."
+msgstr ""
+
+#. translators: %d: number of pages.
+#: src/Legal/Legal.php:310
+#, php-format
+msgid "%d page written."
+msgid_plural "%d pages written."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Legal/Writer.php:140
+msgid "Fill in the legal name and the email in Company details first."
+msgstr ""
+
+#: src/Plugin.php:132
+msgid "Candar Toolkit is turned off by CANDAR_TOOLKIT_DISABLE in wp-config.php."
+msgstr ""
+
+#: src/Security/Htaccess.php:84
+msgid "The server rules made the site fail and were removed again. The .htaccess file is as before."
+msgstr ""
+
+#: src/Security/Htaccess.php:85
+msgid "The server rules could not be written: the .htaccess file is not writable."
+msgstr ""
+
+#. translators: %d: minutes.
+#: src/Security/Login.php:85
+#, php-format
+msgid "Too many failed logins. Try again in %d minute."
+msgid_plural "Too many failed logins. Try again in %d minutes."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Security/Login.php:117
+msgid "The email address or password is incorrect."
+msgstr ""
+
+#: src/Security/Login.php:118
+msgid "The user name, email address or password is incorrect."
+msgstr ""
+
+#: src/Security/Login.php:172
+msgid "Log in with your email address."
+msgstr ""
+
+#: src/Security/Login.php:196
+msgid "Email address"
+msgstr ""
+
+#: src/Security/Security.php:107
+msgid "Some protections are always on and have no settings: no WordPress version in the page source, no PHP version header, no user names in pages, feeds and the REST API for visitors, no file editing in the dashboard. The settings below belong to the site and stay when you switch themes."
+msgstr ""
+
+#: src/Security/Security.php:111
+msgid "Security headers"
+msgstr ""
+
+#: src/Security/Security.php:112
+msgid "Headers"
+msgstr ""
+
+#: src/Security/Security.php:117
+msgid "Basic headers"
+msgstr ""
+
+#: src/Security/Security.php:118
+msgid "Send the basic security headers"
+msgstr ""
+
+#: src/Security/Security.php:119
+msgid "X-Content-Type-Options, X-Frame-Options (same site only), Referrer-Policy and Permissions-Policy (camera, microphone, location and payment off)."
+msgstr ""
+
+#: src/Security/Security.php:124
+msgid "HSTS"
+msgstr ""
+
+#: src/Security/Security.php:125
+msgid "Tell browsers to use only HTTPS for one year"
+msgstr ""
+
+#: src/Security/Security.php:126
+msgid "Only when the site has a permanent SSL certificate. Leave it off if the server or the host already sends this header."
+msgstr ""
+
+#: src/Security/Security.php:132
+msgid "Content Security Policy"
+msgstr ""
+
+#: src/Security/Security.php:133
+msgid "Lets the browser run only the scripts of this site. Applies to visitors who are not logged in. Try \"Report only\" first and check the browser console on every page type."
+msgstr ""
+
+#: src/Security/Security.php:137
+msgid "Mode"
+msgstr ""
+
+#: src/Security/Security.php:140
+msgid "Report only (nothing is blocked)"
+msgstr ""
+
+#: src/Security/Security.php:147
+msgid "Other allowed addresses"
+msgstr ""
+
+#: src/Security/Security.php:148
+msgid "Services the site loads scripts, styles, fonts, frames or data from, e.g. https://www.youtube.com. Only the https origin is kept. Google Analytics addresses are added by itself when it is set in Legal pages."
+msgstr ""
+
+#: src/Security/Security.php:149
+msgid "Add address"
+msgstr ""
+
+#: src/Security/Security.php:165
+msgid "Failed logins"
+msgstr ""
+
+#: src/Security/Security.php:166
+msgid "Login"
+msgstr ""
+
+#: src/Security/Security.php:171
+msgid "Limit"
+msgstr ""
+
+#: src/Security/Security.php:172
+msgid "Lock an address after too many failed logins"
+msgstr ""
+
+#: src/Security/Security.php:173
+msgid "While locked, even the right password is refused."
+msgstr ""
+
+#: src/Security/Security.php:178
+msgid "Attempts"
+msgstr ""
+
+#: src/Security/Security.php:187
+msgid "Lock time (minutes)"
+msgstr ""
+
+#: src/Security/Security.php:197
+msgid "Login form"
+msgstr ""
+
+#: src/Security/Security.php:201
+msgid "Email only"
+msgstr ""
+
+#: src/Security/Security.php:202
+msgid "Log in with the email address only, not the user name"
+msgstr ""
+
+#: src/Security/Security.php:203
+msgid "User names stay hidden; a leaked user name is of no use for logging in."
+msgstr ""
+
+#: src/Security/Security.php:208
+msgid "Error message"
+msgstr ""
+
+#: src/Security/Security.php:209
+msgid "One error message for a wrong address and a wrong password"
+msgstr ""
+
+#: src/Security/Security.php:210
+msgid "The login and password reset forms do not reveal whether an account exists."
+msgstr ""
+
+#: src/Security/Security.php:215
+msgid "Application passwords"
+msgstr ""
+
+#: src/Security/Security.php:216
+msgid "Allow application passwords"
+msgstr ""
+
+#: src/Security/Security.php:217
+msgid "Needed only for mobile apps or outside services that connect to the site."
+msgstr ""
+
+#: src/Security/Security.php:223
+#: src/Security/Security.php:224
+msgid "Hardening"
+msgstr ""
+
+#: src/Security/Security.php:229
+msgid "XML-RPC"
+msgstr ""
+
+#: src/Security/Security.php:230
+msgid "Turn off XML-RPC"
+msgstr ""
+
+#: src/Security/Security.php:231
+msgid "Old remote publishing interface, often used for password guessing. Jetpack and some old apps need it."
+msgstr ""
+
+#: src/Security/Security.php:236
+msgid "Comments"
+msgstr ""
+
+#: src/Security/Security.php:238
+msgid "As in Settings > Discussion"
+msgstr ""
+
+#: src/Security/Security.php:239
+msgid "Off everywhere (forms, feeds, REST API)"
+msgstr ""
+
+#: src/Security/Security.php:245
+#: src/Security/Status.php:66
+msgid "Server rules"
+msgstr ""
+
+#: src/Security/Security.php:246
+msgid "Write protective rules to .htaccess"
+msgstr ""
+
+#: src/Security/Security.php:247
+msgid "Apache and LiteSpeed: blocks wp-config.php, readme.html, license.txt, log files and PHP files in wp-includes; PHP does not run in the uploads folder. The site is tested after writing and the old file is restored on error. Removed when Candar Toolkit is turned off."
+msgstr ""
+
+#: src/Security/Security.php:256
+msgid "Accounts whose user name shows up as their public name, the state of the server rules, and a check that looks at the site the way a visitor does."
+msgstr ""
+
+#: src/Security/Status.php:56
+msgid "Public names"
+msgstr ""
+
+#: src/Security/Status.php:58
+msgid "No account shows its user name as its public name."
+msgstr ""
+
+#: src/Security/Status.php:60
+msgid "These accounts use their user name as display name, nickname or author address. \"Fix\" sets the display name and nickname to the first and last name (or the site name) and gives the author address a random name. The user names do not change."
+msgstr ""
+
+#: src/Security/Status.php:64
+msgid "Fix"
+msgstr ""
+
+#: src/Security/Status.php:68
+msgid "This server does not read .htaccess files (for example nginx). Ask your host to block wp-config.php, readme.html, license.txt, log files and PHP in the uploads folder."
+msgstr ""
+
+#: src/Security/Status.php:70
+msgid "Off."
+msgstr ""
+
+#: src/Security/Status.php:72
+msgid "Written to .htaccess and to the uploads folder."
+msgstr ""
+
+#: src/Security/Status.php:74
+msgid "Removed again: the site failed with the rules."
+msgstr ""
+
+#: src/Security/Status.php:76
+msgid "Not written: the .htaccess file is not writable."
+msgstr ""
+
+#: src/Security/Status.php:80
+msgid "PHP shows errors on the page (display_errors). Ask your host to turn it off, or add define( 'WP_DEBUG_DISPLAY', false ); to wp-config.php."
+msgstr ""
+
+#: src/Security/Status.php:82
+msgid "Check as a visitor"
+msgstr ""
+
+#: src/Security/Status.php:82
+msgid "Loads pages of this site without logging in and looks for version numbers, user names and open files."
+msgstr ""
+
+#: src/Security/Status.php:91
+msgid "Check now"
+msgstr ""
+
+#. translators: %d: number of accounts.
+#: src/Security/Status.php:107
+#, php-format
+msgid "%d account fixed."
+msgid_plural "%d accounts fixed."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Security/Status.php:110
+msgid "Check finished; the results are in the Status tab."
+msgstr ""
+
+#: src/Security/Status.php:179
+#: src/Security/Status.php:182
+msgid "The site could not be loaded from the server itself (loopback request)."
+msgstr ""
+
+#: src/Security/Status.php:185
+msgid "No WordPress version in the page source"
+msgstr ""
+
+#: src/Security/Status.php:186
+msgid "No PHP version header (X-Powered-By)"
+msgstr ""
+
+#: src/Security/Status.php:188
+msgid "No user name on the home page"
+msgstr ""
+
+#: src/Security/Status.php:191
+msgid "Author pages (?author=1) go to the home page"
+msgstr ""
+
+#: src/Security/Status.php:193
+msgid "User list in the REST API is closed"
+msgstr ""
+
+#: src/Security/Status.php:195
+msgid "User list through ?rest_route= is closed"
+msgstr ""
+
+#: src/Security/Status.php:198
+msgid "No user name in the feed"
+msgstr ""
+
+#: src/Security/Status.php:201
+msgid "XML-RPC is closed"
+msgstr ""
+
+#. translators: %s: file path.
+#: src/Security/Status.php:207
+#, php-format
+msgid "%s cannot be opened"
+msgstr ""
+
+#: src/Typography/Typography.php:128
+msgid "Variable (100-900)"
+msgstr ""
+
+#: src/Typography/Typography.php:131
+#: src/Typography/Typography.php:137
+msgid "Fonts"
+msgstr ""
+
+#: src/Typography/Typography.php:132
+msgid "The fonts that come with the theme are chosen in Appearance > Customize > Fonts (Candar > Customize). Upload here only a font the theme does not have, as WOFF2 files; Candar themes add it to the same lists. Files stay on your server; no outside font service is used."
+msgstr ""
+
+#: src/Typography/Typography.php:136
+msgid "Uploaded fonts"
+msgstr ""
+
+#: src/Typography/Typography.php:139
+msgid "One row per file. Rows with the same family name make one font with several weights. Use fonts whose license allows web use."
+msgstr ""
+
+#: src/Typography/Typography.php:143
+msgid "Font files"
+msgstr ""
+
+#: src/Typography/Typography.php:144
+msgid "Add font file"
+msgstr ""
+
+#: src/Typography/Typography.php:150
+msgid "Family name"
+msgstr ""
+
+#: src/Typography/Typography.php:164
+msgid "Normal"
+msgstr ""
+
+#: src/Typography/Typography.php:165
+msgid "Italic"
+msgstr ""
+
+#: src/Typography/Typography.php:172
+msgid "WOFF2 file"
+msgstr ""
+
+#: src/Typography/Typography.php:181
+#: src/Typography/Typography.php:182
+msgid "Typography"
+msgstr ""
+
+#: src/Typography/Typography.php:187
+msgid "Automatic typography"
+msgstr ""
+
+#: src/Typography/Typography.php:188
+msgid "Turn off WordPress automatic typography"
+msgstr ""
+
+#: src/Typography/Typography.php:189
+msgid "Keeps characters as typed: WordPress no longer turns \" - \" into a dash, \"...\" into one character or straight quotes into curly quotes."
+msgstr ""
+
+#: templates/blocks/cookie-table.php:22
+msgid "Cookie"
+msgstr ""
+
+#: templates/blocks/cookie-table.php:23
+msgid "Provider"
+msgstr ""
+
+#: templates/blocks/cookie-table.php:24
+msgid "Purpose"
+msgstr ""
+
+#: templates/blocks/cookie-table.php:25
+msgid "Duration"
+msgstr ""
+
+#: templates/blocks/cookie-table.php:26
+msgid "Type"
+msgstr ""
+
+#: templates/blocks/imprint-table.php:14
+msgid "Fill in Candar > Company details to show the imprint table."
+msgstr ""
+
+#: templates/compare-page.php:18
+msgid "No products to compare yet. Use the Compare button on product cards."
+msgstr ""
+
+#: templates/compare-page.php:20
+msgid "Clear the list"
+msgstr ""
+
+#. translators: %s: product name.
+#: templates/compare-page.php:32
+#, php-format
+msgid "Remove %s"
+msgstr ""
+
+#: views/admin/customize.php:16
+msgid "Open Customize"
+msgstr ""
+
+#: views/admin/customize.php:19
+msgid "Logo, colors, fonts and layout are set in Appearance > Customize, where you see the changes live before publishing them. Click a section to open it there."
+msgstr ""
+
+#: views/admin/demo.php:20
+msgid "Images"
+msgstr ""
+
+#: views/admin/demo.php:21
+msgid "Categories, tags and attribute values"
+msgstr ""
+
+#: views/admin/demo.php:22
+msgid "Product attributes"
+msgstr ""
+
+#: views/admin/demo.php:24
+msgid "Blog posts"
+msgstr ""
+
+#: views/admin/demo.php:25
+msgid "Products"
+msgstr ""
+
+#: views/admin/demo.php:26
+msgid "Product categories"
+msgstr ""
+
+#: views/admin/demo.php:27
+msgid "Product details"
+msgstr ""
+
+#: views/admin/demo.php:30
+msgid "Blocks"
+msgstr ""
+
+#: views/admin/demo.php:31
+msgid "Appearance settings"
+msgstr ""
+
+#: views/admin/demo.php:33
+msgid "Forms"
+msgstr ""
+
+#. translators: %s: address of the development demo source.
+#: views/admin/demo.php:50
+#, php-format
+msgid "Development source (CANDAR_TOOLKIT_DEMO_SOURCE): %s"
+msgstr ""
+
+#: views/admin/demo.php:56
+msgid "The active theme has no Candar demo content. Demo content is available for Candar themes such as Candar Store Pyramid."
+msgstr ""
+
+#: views/admin/demo.php:63
+msgid "Fill an empty site with the theme's sample pages, products, menus and settings to see how everything fits together, then replace them with your own content. Everything the demo adds is marked and can be removed with one click."
+msgstr ""
+
+#: views/admin/demo.php:65
+msgid "Importing runs in steps and needs JavaScript. Removing works without it."
+msgstr ""
+
+#: views/admin/demo.php:83
+msgid "An import did not finish"
+msgstr ""
+
+#. translators: %s: step name.
+#: views/admin/demo.php:87
+#, php-format
+msgid "It stopped at step \"%s\". Continue where it stopped, or stop it and remove what was added."
+msgstr ""
+
+#: views/admin/demo.php:94
+msgid "Continue the import"
+msgstr ""
+
+#: views/admin/demo.php:95
+msgid "Stop the import"
+msgstr ""
+
+#: views/admin/demo.php:101
+msgid "Part of the demo content is on your site"
+msgstr ""
+
+#: views/admin/demo.php:101
+msgid "Demo content is imported"
+msgstr ""
+
+#. translators: 1: demo id and version, 2: language code, 3: date.
+#: views/admin/demo.php:105
+#, php-format
+msgid "Demo %1$s (%2$s), %3$s."
+msgstr ""
+
+#: views/admin/demo.php:110
+msgid "Item"
+msgstr ""
+
+#: views/admin/demo.php:110
+msgid "Created"
+msgstr ""
+
+#: views/admin/demo.php:110
+msgid "Already on the site"
+msgstr ""
+
+#: views/admin/demo.php:110
+msgid "Skipped"
+msgstr ""
+
+#. translators: %d: number of warnings.
+#: views/admin/demo.php:128
+#, php-format
+msgid "%d warning"
+msgid_plural "%d warnings"
+msgstr[0] ""
+msgstr[1] ""
+
+#: views/admin/demo.php:139
+msgid "View the site"
+msgstr ""
+
+#: views/admin/demo.php:146
+#: views/admin/demo.php:151
+msgid "Remove demo content"
+msgstr ""
+
+#: views/admin/demo.php:147
+msgid "Deletes only the items the demo added (pages, products, posts, images, categories, menus) and restores the settings the demo changed. Items that were already on your site and everything you added yourself stay. Demo items you edited are deleted too."
+msgstr ""
+
+#: views/admin/demo.php:153
+msgid "Remove and import again"
+msgstr ""
+
+#: views/admin/demo.php:162
+msgid "Get the demo from candarteknoloji.com"
+msgstr ""
+
+#: views/admin/demo.php:166
+msgid "When you click the button, this site's server downloads the demo list, its preview image and later the demo files from candarteknoloji.com. Your browser does not connect to candarteknoloji.com. The requests send only the theme name, the theme version and the Candar Toolkit version; no site address or personal data. As with any download, candarteknoloji.com sees the IP address of this site's server. Nothing is downloaded until you click the button."
+msgstr ""
+
+#: views/admin/demo.php:170
+msgid "Show the available demo"
+msgstr ""
+
+#: views/admin/demo.php:174
+msgid "There is no demo for this theme version yet. Update the theme and Candar Toolkit, then try again."
+msgstr ""
+
+#: views/admin/demo.php:179
+msgid "Demo preview"
+msgstr ""
+
+#. translators: 1: number of images, 2: download size.
+#: views/admin/demo.php:192
+#, php-format
+msgid "Images: %1$s (%2$s)"
+msgstr ""
+
+#. translators: %s: language code such as tr_TR.
+#: views/admin/demo.php:199
+#, php-format
+msgid "Language: %s"
+msgstr ""
+
+#: views/admin/demo.php:204
+msgid "Needed before importing:"
+msgstr ""
+
+#. translators: %s: plugin names.
+#: views/admin/demo.php:218
+#, php-format
+msgid "Recommended: %s. Without a form plugin the contact section has no form; you can add one later."
+msgstr ""
+
+#: views/admin/demo.php:222
+msgid "Colours, fonts and the logo are not changed (Appearance > Customize)."
+msgstr ""
+
+#: views/admin/demo.php:225
+msgid "Your site already has pages or products. The demo adds its own next to them and may change the home page, the menu and theme settings (they are restored when you remove the demo)."
+msgstr ""
+
+#: views/admin/demo.php:226
+msgid "I understand; add the demo content to this site."
+msgstr ""
+
+#: views/admin/demo.php:230
+msgid "Import demo content"
+msgstr ""
+
+#: views/admin/guide.php:18
+msgid "How the theme and Candar Toolkit are set up, screen by screen. Each part links to the screen it describes."
+msgstr ""
+
+#: views/admin/guide.php:19
+msgid "Contents"
+msgstr ""
+
+#: views/admin/guide.php:41
+msgid "Go to screen"
+msgstr ""
+
+#: views/admin/layouts.php:17
+msgid "Matches the layout"
+msgstr ""
+
+#: views/admin/layouts.php:18
+msgid "Sections missing"
+msgstr ""
+
+#: views/admin/layouts.php:19
+msgid "Different order"
+msgstr ""
+
+#: views/admin/layouts.php:20
+msgid "Extra sections"
+msgstr ""
+
+#: views/admin/layouts.php:21
+msgid "Standard page (no sections)"
+msgstr ""
+
+#: views/admin/layouts.php:27
+#: views/admin/screen.php:46
+msgid "Settings sections"
+msgstr ""
+
+#: views/admin/layouts.php:28
+#: views/admin/layouts.php:34
+msgid "Page layouts"
+msgstr ""
+
+#: views/admin/layouts.php:29
+#: views/admin/layouts.php:82
+msgid "Reset to defaults"
+msgstr ""
+
+#: views/admin/layouts.php:35
+msgid "Each page can follow one of the theme layouts. \"Reset to layout\" puts the sections in the layout order, keeps your texts, adds missing sections with their default content and moves extra standard blocks into a content area. The previous version stays in the page revisions."
+msgstr ""
+
+#: views/admin/layouts.php:37
+msgid "The theme has no layouts."
+msgstr ""
+
+#: views/admin/layouts.php:43
+#: views/admin/layouts.php:53
+msgid "Layout"
+msgstr ""
+
+#: views/admin/layouts.php:55
+msgid "- None -"
+msgstr ""
+
+#: views/admin/layouts.php:61
+msgid "Closest layout (not saved yet)."
+msgstr ""
+
+#: views/admin/layouts.php:69
+msgid "Reset to layout"
+msgstr ""
+
+#: views/admin/layouts.php:74
+msgid "Save layouts"
+msgstr ""
+
+#: views/admin/layouts.php:83
+msgid "The chosen screens go back to the theme defaults. A backup is kept, so the last reset can be undone once. Pages are reset in the Page layouts tab."
+msgstr ""
+
+#: views/admin/layouts.php:92
+msgid "Reset the chosen screens"
+msgstr ""
+
+#. translators: %s: date and time.
+#: views/admin/layouts.php:101
+#, php-format
+msgid "Last reset: %s"
+msgstr ""
+
+#: views/admin/layouts.php:103
+msgid "Undo the last reset"
+msgstr ""
+
+#: views/admin/page-sections.php:64
+msgid "Open in the block editor"
+msgstr ""
+
+#: views/admin/page-sections.php:65
+msgid "View page"
+msgstr ""
+
+#: views/admin/page-sections.php:98
+msgid "This page does not exist yet."
+msgstr ""
+
+#: views/admin/page-sections.php:103
+msgid "Create page"
+msgstr ""
+
+#: views/admin/page-sections.php:119
+msgid "The sections of this page, in order. The same sections can be edited in the block editor; both places change the same content. Standard blocks are listed too and can be moved or removed here."
+msgstr ""
+
+#: views/admin/page-sections.php:147
+#: views/admin/screen.php:97
+msgid "Save changes"
+msgstr ""
+
+#: views/admin/page-sections.php:150
+msgid "Choose a page to edit its sections."
+msgstr ""
+
+#: views/admin/shared.php:14
+msgid "Add shared section"
+msgstr ""
+
+#: views/admin/shared.php:17
+msgid "A shared section (synced pattern) is used on several pages; when you change it in one place, it changes everywhere."
+msgstr ""
+
+#: views/admin/shared.php:19
+msgid "Used on"
+msgstr ""
+
+#: views/admin/shared.php:22
+msgid "No shared sections yet."
+msgstr ""
+
+#: views/admin/shared.php:31
+msgid "Not used"
+msgstr ""
+
+#: assets/editor/editor.js:339
+msgid "Up"
+msgstr ""
+
+#: assets/editor/editor.js:340
+msgid "Down"
+msgstr ""
+
+#: assets/editor/editor.js:353
+msgid "Settings"
+msgstr ""
+
+#: assets/editor/editor.js:354
+msgid "Section"
+msgstr ""
+
+#: assets/editor/editor.js:355
+msgid "Hide section"
+msgstr ""
+
+#: assets/editor/editor.js:355
+msgid "The section stays in the page but is not shown on the site."
+msgstr ""
+
+#: assets/editor/editor.js:356
+msgid "Less top and bottom spacing"
+msgstr ""
+
+#. translators: %s: field label.
+#: assets/editor/editor.js:358
+#, js-format
+msgid "Reset \"%s\" to default"
+msgstr ""
+
+#: assets/editor/editor.js:366
+msgid "Add item"
+msgstr ""
